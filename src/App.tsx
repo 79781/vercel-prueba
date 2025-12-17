@@ -21,7 +21,7 @@ function App() {
         <button onClick={() => setCount((count) => count + 1)}>
           count is {count}
         </button>
-        <p>Para hacer una PR</p>
+        <p>Para hacer una PR, ahora encima de la otra PR</p>
       </div>
       <p className="read-the-docs">Otra prueba mas</p>
     </>
